@@ -279,10 +279,10 @@ This project is licensed under the MIT License.
 
 # 👨‍💻 Author
 
-**Lakshman Ulli**
+**Lakshmi Prasanna Ponnaganti**
 
-* GitHub: https://github.com/lakshmanulli
-* LinkedIn: Add your LinkedIn profile here
+* GitHub: https://github.com/lakshmiprasannaponnaganti23
+* LinkedIn: https://www.linkedin.com/in/lakshmi-prasanna-ponnaganti/
 
 ---
 
